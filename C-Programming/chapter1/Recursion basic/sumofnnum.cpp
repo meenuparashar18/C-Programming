@@ -1,7 +1,7 @@
 //parametersied function
 
-#include<bits/stdc++.h>
-using namespace std;
+// #include<bits/stdc++.h>
+// using namespace std;
 // void  f(int i,  int sum){
 //     if(i < 1)
 //         return;
