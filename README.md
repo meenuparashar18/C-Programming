@@ -11,48 +11,113 @@ This repository documents my learning journey as I build strong problem-solving 
 - Build consistency through daily coding
 - Strengthen coding interview preparation
 - Prepare for internships and software engineering opportunities
+---
 
-## 📚 Roadmap
+## 📚  DSA Roadmap
 
-- [ ] Input / Output
-- [ ] Data Types
-- [ ] Operators
-- [ ] Conditional Statements
-- [ ] Loops
-- [ ] Functions
-- [ ] Arrays
-- [ ] Strings
-- [ ] Recursion
-- [ ] Linked Lists
-- [ ] Stacks & Queues
-- [ ] Trees
-- [ ] Graphs
-- [] Dynamic Programming
+- [x] Step 1: Learn the Basics
+- [x] Step 2: Learn Important Sorting Techniques
+- [ ] Step 3: Arrays *(In Progress 🔄)*
+- [ ] Step 4: Binary Search
+- [ ] Step 5: Strings
+- [ ] Step 6: Linked List
+- [ ] Step 7: Recursion
+- [ ] Step 8: Bit Manipulation
+- [ ] Step 9: Stack & Queue
+- [ ] Step 10: Sliding Window & Two Pointers
+- [ ] Step 11: Heaps
+- [ ] Step 12: Greedy Algorithms
+- [ ] Step 13: Binary Trees
+- [ ] Step 14: Binary Search Trees
+- [ ] Step 15: Graphs
+- [ ] Step 16: Dynamic Programming
+- [ ] Step 17: Tries
+- [ ] Step 18: Advanced Topics
+
+---
 
 ## 📂 Repository Structure
 
 ```text
-01_Basics
-02_Arrays
-03_Strings
-04_Functions
-05_Recursion
-06_LinkedList
-07_Stack
-08_Queue
-09_Trees
-10_Graphs
-11_DP
+📦 Cpp-DSA-Journey
+│
+├── 📁 01_Basics
+│   ├── Input_Output
+│   ├── Data_Types
+│   ├── Operators
+│   ├── Conditional_Statements
+│   ├── Loops
+│   ├── Functions
+│   ├── Patterns
+│   ├── Maths
+│   └── STL
+│
+├── 📁 02_Sorting
+│   ├── Bubble_Sort
+│   ├── Selection_Sort
+│   ├── Insertion_Sort
+│   ├── Merge_Sort
+│   └── Quick_Sort
+│
+├── 📁 03_Arrays
+│   ├── Easy
+│   ├── Medium
+│   └── Hard
+│
+├── 📁 04_Binary_Search
+│
+├── 📁 05_Strings
+│
+├── 📁 06_Linked_List
+│
+├── 📁 07_Recursion
+│
+├── 📁 08_Bit_Manipulation
+│
+├── 📁 09_Stack
+│
+├── 📁 10_Queue
+│
+├── 📁 11_Sliding_Window_&_Two_Pointers
+│
+├── 📁 12_Heaps
+│
+├── 📁 13_Greedy
+│
+├── 📁 14_Binary_Trees
+│
+├── 📁 15_Binary_Search_Trees
+│
+├── 📁 16_Graphs
+│
+├── 📁 17_Dynamic_Programming
+│
+├── 📁 18_Tries
+│
+├── 📁 19_Advanced_Topics
+│
+└── 📄 README.md
 ```
-
-## 🌟 Why This Repository?
-
-This repository serves as a record of my progress, consistency, and growth as I learn C++ and Data Structures & Algorithms.
-
-Every solution in this repository represents a step forward in my journey of becoming a better programmer.
 
 ---
 
-⭐ Started: June 2026
+## 🌟 Why This Repository?
 
-💻 Code • Learn • Improve • Repeat
+This repository reflects my journey of learning Data Structures & Algorithms from the ground up. Every solution represents consistent practice, improved logical thinking, and one step closer to becoming a better software engineer.
+
+I believe that consistency beats intensity, and this repository serves as a record of that commitment.
+
+---
+
+## 📈 Progress
+
+- ✅ C++ Fundamentals
+- ✅ Sorting Algorithms
+- 🔄 Arrays
+- ⏳ More topics coming soon...
+
+---
+
+⭐ **Started:** June 2026
+
+💻 **Code • Learn • Practice • Repeat**
