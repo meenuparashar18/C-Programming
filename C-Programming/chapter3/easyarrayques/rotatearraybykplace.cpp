@@ -57,10 +57,10 @@ using namespace std;
 
 //     return 0;
 // }
-void leftRotate(int arr[] , int n , int d){
-    reverse(arr , arr+d);
-    reverse(arr+d , arr+n);
-    reverse(arr , arr+n);
-}
+// void leftRotate(int arr[] , int n , int d){
+//     reverse(arr , arr+d);
+//     reverse(arr+d , arr+n);
+//     reverse(arr , arr+n);
+// }
 
 

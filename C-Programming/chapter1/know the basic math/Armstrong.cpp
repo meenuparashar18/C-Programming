@@ -44,3 +44,70 @@
 
 //     return 0;
 // }
+
+
+
+
+
+// #include <iostream>
+// using namespace std;
+
+// int main() {
+//     int n;
+//     cin >> n;
+
+//     int arr[n];
+
+//     for (int i = 0; i < n; i++) {
+//         cin >> arr[i];
+//     }
+
+//     int count = 0;
+//     int maxCount = 0;
+
+//     for (int i = 0; i < n; i++) {
+//         if (arr[i] == 1) {
+//             count++;
+//             if (count > maxCount) {
+//                 maxCount = count;
+//             }
+//         } else {
+//             count = 0;
+//         }
+//     }
+
+//     cout << maxCount;
+
+//     return 0;
+// }
+
+
+///largest number using bimary search
+// #include<bits/stdc++.h>
+// using namespace std;
+// int main(){
+//     int n;
+//     cin >> n;
+//     int arr[n];
+//     for(int i=0; i<n; i++){
+//         cin >> arr[i];
+
+//     }
+//     int low =0;
+//     int high = n-1;
+//     while(low < high){
+//         int mid = low+(high - low+1)/2;
+//         low = mid;
+//     }
+//         cout << "largest ele" << arr[low];
+// return 0;
+    
+// }
+//first occurance of an element in sorted array
+// #include<bits/stdc++.h>
+// using namespace std;
+// int main(){
+//     int n;
+//     cin >> n;
+    
+// }
