@@ -1,5 +1,5 @@
-#include <bits/stdc++.h>
-using namespace std;
+// #include <bits/stdc++.h>
+// using namespace std;
 
 //bruth frce approach
 // void leftRotate(int arr[] , int n , int d){
